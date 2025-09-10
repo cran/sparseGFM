@@ -1,0 +1,9 @@
+385b0d3203a117ca7daaa33eb8c8e1ee *DESCRIPTION
+5fd727522848700bd7bd1775812a98a0 *NAMESPACE
+cb815b490347a88b650ed6ed20c00be8 *R/sparseGFM.R
+4641c657e7201fc0bb3cf74ed6e29507 *man/add_identifiability.Rd
+4dc34f168bbd31d256d9bf88c10aa57f *man/cv.sparseGFM.Rd
+0c27a505c781a755c299ec1205381ff3 *man/eval.space.Rd
+9344095c30c596f24da7385f081f4a6a *man/evaluate_performance.Rd
+61e97d9fae59deac205ad62a5110b18d *man/facnum.sparseGFM.Rd
+4dda6564d702d8802aa124b4d9af6a54 *man/sparseGFM.Rd
